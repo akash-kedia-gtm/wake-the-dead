@@ -1,4 +1,4 @@
-export type SignalKind = "hiring" | "funding" | "news";
+import type { Check, SignalKind } from "./signals.ts";
 
 export interface Company {
   id: string;
@@ -7,12 +7,6 @@ export interface Company {
   contact: { name: string; title: string };
   deal: { status: "Lost"; date: string; blocker: string; reason: string; doNotContact: boolean };
   notes: { id: string; date: string; summary: string }[];
-}
-
-export interface Check {
-  kind: SignalKind;
-  status: "checked" | "failed";
-  event?: { id: string; date: string; summary: string };
 }
 
 export const companyBrain = {
