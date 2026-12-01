@@ -10,7 +10,7 @@ export function json(body: unknown, status = 200): Response {
   return Response.json(body, { status, headers: { "Cache-Control": "no-store" } });
 }
 
-export function serve(name: string, handler: (request: Request, path: string) => Promise<Response>) {
+export function serve(name: string, handler: (request: Request, path: string) => Promise<Response>, mode = "fixture") {
   Deno.serve(async (request) => {
     const pathname = new URL(request.url).pathname;
     const functionPath = "/" + name;
@@ -18,7 +18,7 @@ export function serve(name: string, handler: (request: Request, path: string) =>
     const path = (index < 0 ? pathname : pathname.slice(index + functionPath.length)) || "/";
     try {
       if (path === "/health" && request.method === "GET") {
-        return json({ function: name, mode: "fixture", status: "ok" });
+        return json({ function: name, mode, status: "ok" });
       }
       if (!request.headers.get("x-wtd-token")) throw new HttpError(401, "Missing backend token");
       return await handler(request, path);
