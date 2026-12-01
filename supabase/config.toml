@@ -1,0 +1,14 @@
+project_id = "wake-the-dead"
+
+[db]
+major_version = 17
+
+# Data routes validate a Vault-generated backend token in the database.
+[functions.crm-import]
+verify_jwt = false
+
+[functions.signals-and-wiki]
+verify_jwt = false
+
+[functions.wiki-and-questions]
+verify_jwt = false
