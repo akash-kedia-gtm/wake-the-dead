@@ -1,0 +1,94 @@
+{
+  "id": "orbitsecure-example-com",
+  "name": "OrbitSecure",
+  "domain": "orbitsecure.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Director of Support"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Director of Support"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C18 | OrbitSecure — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-11-05",
+    "blocker": "unknown",
+    "reason": "Internal policy prohibits generative support replies",
+    "details": "Security policy forbids generative drafting on customer tickets, including human-approved drafts. No exception approved.",
+    "revisitCondition": "Need an explicit approved policy change or permissible use case before another pilot.",
+    "firstContact": "2026-09-23",
+    "lastContact": "2026-11-03",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C18 | OrbitSecure — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-11-05",
+      "blocker": "unknown",
+      "reason": "Internal policy prohibits generative support replies",
+      "details": "Security policy forbids generative drafting on customer tickets, including human-approved drafts. No exception approved.",
+      "revisitCondition": "Need an explicit approved policy change or permissible use case before another pilot.",
+      "firstContact": "2026-09-23",
+      "lastContact": "2026-11-03",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-09-23",
+      "title": "[DEMO] C18-CALL-01 | 2026-09-23 | Support discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C18-CALL-01\n- Account: OrbitSecure (C18)\n- Historical date: 2026-09-23, 10:00 (America/New_York)\n- Duration: 25 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C18 | OrbitSecure — RelayPilot AI\n## Call notes\nDemo contact 1 described 25 agents and roughly 21k Zendesk tickets per month. Troubleshooting is repetitive but often touches sensitive configuration details. She asked about source access and audit logs. We explained the proposed human-review workflow. She said any generative use needs security review before an evaluation.\n## SDR notes — Demo SDR 1\nStrong apparent workload fit, security policy unqualified. Do not request real ticket data until they approve the use case.\n## Agreed next step at the time\nSend architecture and policy questionnaire.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-07",
+      "title": "[DEMO] C18-CALL-02 | 2026-10-07 | Policy review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C18-CALL-02\n- Account: OrbitSecure (C18)\n- Historical date: 2026-10-07, 11:30 (America/New_York)\n- Duration: 30 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C18 | OrbitSecure — RelayPilot AI\n## Call notes\nDemo contact 1's security team prohibits generative reply drafting on customer tickets. She asked whether human approval makes it permissible. We can explain the product, but policy exceptions are their decision; no exception has been granted. Explored routing-only use conceptually without offering a separate product or price.\n## SDR notes — Demo SDR 1\nHuman review does not negate their policy. Avoid classifying generic audit controls as approval.\n## Agreed next step at the time\nDemo contact 1 to ask whether any narrowly scoped use is allowed.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-10-21",
+      "title": "[DEMO] C18-CALL-03 | 2026-10-21 | Exception discussion",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C18-CALL-03\n- Account: OrbitSecure (C18)\n- Historical date: 2026-10-21, 14:00 (America/New_York)\n- Duration: 18 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C18 | OrbitSecure — RelayPilot AI\n## Call notes\nDemo contact 1 confirmed the restriction includes drafts that are never sent automatically. Security would not allow customer ticket content in the proposed workflow. She asked about using only public documentation; that would not meet her stated operational use case. No live data or pilot connection established.\n## SDR notes — Demo SDR 1\nNo acceptable evaluation route yet. Funding and support hiring would not change this policy. Need direct evidence of a changed rule or permitted scope.\n## Agreed next step at the time\nOne final confirmation after policy owner review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-11-03",
+      "title": "[DEMO] C18-CALL-04 | 2026-11-03 | Policy decision final",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C18-CALL-04\n- Account: OrbitSecure (C18)\n- Historical date: 2026-11-03, 10:30 (America/New_York)\n- Duration: 9 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C18 | OrbitSecure — RelayPilot AI\n## Call notes\nNo exception available. Demo contact 1 prefers closing the evaluation rather than preparing another proposal with the same restriction. She is willing to hear about a future permissible use case but did not approve ongoing testing. Budget and procurement were not reached.\n## SDR notes — Demo SDR 1\nClose Lost: internal AI policy. Product fit and money are secondary until the use is allowed. No assumption that a new executive will overturn policy.\n## Agreed next step at the time\nNo follow-up date agreed.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-11-05",
+      "title": "[DEMO] C18 | 2026-11-05 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: OrbitSecure\n- Domain: orbitsecure.example.com\n- Business: Cloud security SaaS\n- Location: New York, US\n- Historical snapshot: 290 employees; 25 support agents; approximately 21000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, Director of Support\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-11-05\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Internal policy prohibits generative support replies\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-09-23\n- Last contact: 2026-11-03\n- Completed calls: 4\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nSecurity policy forbids generative drafting on customer tickets, including human-approved drafts. No exception approved.\n## Recorded conditions for any future review\nNeed an explicit approved policy change or permissible use case before another pilot.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C18-CALL-01 — 2026-09-23: Support discovery (25 minutes)\n- C18-CALL-02 — 2026-10-07: Policy review (30 minutes)\n- C18-CALL-03 — 2026-10-21: Exception discussion (18 minutes)\n- C18-CALL-04 — 2026-11-03: Policy decision final (9 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

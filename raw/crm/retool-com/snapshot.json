@@ -1,0 +1,70 @@
+{
+  "id": "retool-com",
+  "name": "Retool",
+  "domain": "retool.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Director of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Director of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C38 | Retool — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-22",
+    "blocker": "budget",
+    "reason": "Budget freeze pending financing",
+    "details": "In this fictional scenario the team liked the proposed intake workflow, but finance paused new tool commitments pending the next budget decision.",
+    "revisitCondition": "Revisit once the demo buyer confirms a support-tool budget and a finance approver.",
+    "firstContact": "2026-10-20",
+    "lastContact": "2026-10-20",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C38 | Retool — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-22",
+      "blocker": "budget",
+      "reason": "Budget freeze pending financing",
+      "details": "In this fictional scenario the team liked the proposed intake workflow, but finance paused new tool commitments pending the next budget decision.",
+      "revisitCondition": "Revisit once the demo buyer confirms a support-tool budget and a finance approver.",
+      "firstContact": "2026-10-20",
+      "lastContact": "2026-10-20",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-10-20",
+      "title": "[DEMO] C38 | 2026-10-20 | Discovery call",
+      "summary": "**SYNTHETIC CRM DEMO. THE COMPANY AND PUBLIC DOMAIN ARE REAL. THIS CONTACT AND CONVERSATION ARE FICTIONAL.**\n## Call notes\nThe demo buyer described documenting internal application troubleshooting as the first workflow to evaluate. We walked through one queue, source-linked draft replies, and human review. In this fictional scenario the team liked the proposed intake workflow, but finance paused new tool commitments pending the next budget decision.\n## SDR notes\nDemo SDR 1 proposed a narrow pilot and asked who would own it. Revisit once the demo buyer confirms a support-tool budget and a finance approver.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-22",
+      "title": "[DEMO] C38 | 2026-10-22 | Closed-lost summary",
+      "summary": "**SYNTHETIC CRM DEMO. THIS OPPORTUNITY AND SALES HISTORY ARE FICTIONAL.**\n## Why the deal closed lost\nBudget freeze pending financing. In this fictional scenario the team liked the proposed intake workflow, but finance paused new tool commitments pending the next budget decision.\n## Revisit condition\nRevisit once the demo buyer confirms a support-tool budget and a finance approver.\nThe proposed USD 24,000 annual pilot and Demo SDR 1 SDR label are test data.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

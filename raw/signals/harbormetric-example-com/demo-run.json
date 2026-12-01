@@ -1,0 +1,29 @@
+{
+  "mode": "unconfigured",
+  "checkedAt": "2026-12-01T10:21:41.098Z",
+  "company": {
+    "id": "harbormetric-example-com",
+    "name": "HarborMetric",
+    "domain": "harbormetric.example.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    },
+    {
+      "kind": "news",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    },
+    {
+      "kind": "hiring",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    }
+  ]
+}

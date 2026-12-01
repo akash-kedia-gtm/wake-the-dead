@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:23:00.368Z",
+  "company": {
+    "id": "brex-com",
+    "name": "Brex",
+    "domain": "brex.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "brex-com-funding",
+        "date": "2026-11-03",
+        "dateBasis": "source",
+        "summary": "Brex Valuation and Revenue: From $12.3B to a $5.15B Sale",
+        "url": "https://okara.ai/blog/brex-revenue-growth"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "mode": "unconfigured",
+  "checkedAt": "2026-12-01T10:22:00.196Z",
+  "company": {
+    "id": "northpeak-example-com",
+    "name": "NorthPeak Ops",
+    "domain": "northpeak.example.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    },
+    {
+      "kind": "news",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    },
+    {
+      "kind": "hiring",
+      "status": "not_configured",
+      "attempts": 0,
+      "detail": "Fictional demo domain. The search was skipped."
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 A GTM signal engine that combines Attio deal history with hiring, funding and news to show which closed-lost deals are worth revisiting and why.
 
+Browse the [demo index](index.md) for 40 company pages and links to the redacted CRM and signal inputs. This snapshot shows the results of a demo run with synthetic deals and public signal sources.
+
 CRM ingestion reads the RelayPilot demo batch from Attio. Question answering and wiki synthesis use deterministic rules. PostgreSQL stores sources in `wtd.raw` and published Markdown in `wtd.wiki`, both behind a server-only RPC. The fictional Attio domains are skipped during live signal collection.
 
 | Function | Routes | Responsibility |

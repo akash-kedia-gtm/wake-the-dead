@@ -1,0 +1,47 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:23:00.432Z",
+  "company": {
+    "id": "pretxt-ai",
+    "name": "Pretxt",
+    "domain": "pretxt.ai"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "pretxt-ai-funding",
+        "date": "2026-11-29",
+        "dateBasis": "source",
+        "summary": "Bipsiq on Instagram: \"Pretxt Raises $5 Million in Seed Funding Led by Deciens Capital. US-Irish enterprise AI startup Pret…\"",
+        "url": "https://www.instagram.com/p/DgVI1mhF-_i"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "pretxt-ai-news",
+        "date": "2026-12-01",
+        "dateBasis": "source",
+        "category": "other",
+        "summary": "AI supervision start-up Pretxt launches from stealth with $5m - FinTech Futures",
+        "url": "https://www.fintechfutures.com/ai-in-fintech/ai-supervision-start-up-pretxt-launches-from-stealth-with-5m"
+      }
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

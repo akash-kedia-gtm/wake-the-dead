@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:22:32.764Z",
+  "company": {
+    "id": "ramp-com",
+    "name": "Ramp",
+    "domain": "ramp.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "ramp-com-funding",
+        "date": "2026-11-18",
+        "dateBasis": "source",
+        "summary": "Ramp raises $1.85 billion at a $60 billion valuation - 7wData",
+        "url": "https://7wdata.be/artificial-intelligence/ramp-raises-1-85-billion-60-billion-valuation"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

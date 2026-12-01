@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:21:41.022Z",
+  "company": {
+    "id": "faire-com",
+    "name": "Faire",
+    "domain": "faire.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "faire-com-funding",
+        "date": "2026-11-02",
+        "dateBasis": "source",
+        "summary": "Wholesale marketplace Faire survived the ‘fog of crazy valuations.’ Now, it’s eyeing an IPO | Fortune",
+        "url": "https://fortune.com/2026/11/02/wholesale-marketplace-faire-survived-fog-of-crazy-valuations-now-eyeing-ipo"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "clearbridgeapi-example-com",
+  "name": "ClearBridge API",
+  "domain": "clearbridgeapi.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Director of Support"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Director of Support"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C09 | ClearBridge API — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-08-14",
+    "blocker": "unknown",
+    "reason": "Freshdesk integration unsupported",
+    "details": "Buyer will not migrate helpdesks or use manual ticket uploads. $36000 was plausible but never approved.",
+    "revisitCondition": "Verify a compatible helpdesk migration or availability of an approved Freshdesk integration.",
+    "firstContact": "2026-06-30",
+    "lastContact": "2026-08-12",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C09 | ClearBridge API — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-08-14",
+      "blocker": "unknown",
+      "reason": "Freshdesk integration unsupported",
+      "details": "Buyer will not migrate helpdesks or use manual ticket uploads. $36000 was plausible but never approved.",
+      "revisitCondition": "Verify a compatible helpdesk migration or availability of an approved Freshdesk integration.",
+      "firstContact": "2026-06-30",
+      "lastContact": "2026-08-12",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-06-30",
+      "title": "[DEMO] C09-CALL-01 | 2026-06-30 | Support discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C09-CALL-01\n- Account: ClearBridge API (C09)\n- Historical date: 2026-06-30, 11:00 (Asia/Kolkata)\n- Duration: 24 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C09 | ClearBridge API — RelayPilot AI\n## Call notes\nDemo contact 1 described repetitive API authentication and rate-limit questions across 16 support agents. Roughly 14k tickets/month. Uses Freshdesk and has invested in custom routing there. Asked which helpdesks we support. Explained Zendesk and Intercom; no production Freshdesk integration is available.\n## SDR notes — Demo SDR 1\nStrong use case but integration gap surfaced early. Need to establish whether any acceptable scope exists before forecasting.\n## Agreed next step at the time\nShort architecture review of requirements.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-14",
+      "title": "[DEMO] C09-CALL-02 | 2026-07-14 | Integration requirements",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C09-CALL-02\n- Account: ClearBridge API (C09)\n- Historical date: 2026-07-14, 14:00 (Asia/Kolkata)\n- Duration: 33 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C09 | ClearBridge API — RelayPilot AI\n## Call notes\nDemo contact 1 needs drafts and references inside the existing Freshdesk workflow. A separate upload process would require agents to switch tools and copy customer context. She asked if our API could replace a supported connector. Explained that a reliable write-back, permissions and sync approach would need separate engineering; no delivery date promised.\n## SDR notes — Demo SDR 1\nAn API existing is not the same as a supported end-to-end integration. Do not commit roadmap dates.\n## Agreed next step at the time\nDemo contact 1 to check whether a helpdesk migration is already planned.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-07-30",
+      "title": "[DEMO] C09-CALL-03 | 2026-07-30 | Commercial fit check",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C09-CALL-03\n- Account: ClearBridge API (C09)\n- Historical date: 2026-07-30, 10:00 (Asia/Kolkata)\n- Duration: 17 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C09 | ClearBridge API — RelayPilot AI\n## Call notes\nNo helpdesk migration is planned, according to Demo contact 1. Annual $36k would be within a plausible discussion range if integration existed, but procurement has not reviewed it. She declined a manual-data pilot because it would not test her real operating process. Requested confirmation that no connector was due immediately.\n## SDR notes — Demo SDR 1\nBudget plausibility is not approval. Manual pilot would not validate workflow fit.\n## Agreed next step at the time\nConfirm supported scope and close if unchanged.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-08-12",
+      "title": "[DEMO] C09-CALL-04 | 2026-08-12 | Integration blocker disposition",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C09-CALL-04\n- Account: ClearBridge API (C09)\n- Historical date: 2026-08-12, 16:00 (Asia/Kolkata)\n- Duration: 10 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C09 | ClearBridge API — RelayPilot AI\n## Call notes\nConfirmed Freshdesk remains unsupported with no committed release date. Demo contact 1 will not move helpdesks to use RelayPilot. She agreed the opportunity should close and asked to hear only if integration compatibility changes. No other product evaluation result was obtained.\n## SDR notes — Demo SDR 1\nClose Lost: integration mismatch. Future helpdesk migration news needs exact product verification, not an inferred logo match.\n## Agreed next step at the time\nNo active evaluation.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-08-14",
+      "title": "[DEMO] C09 | 2026-08-14 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: ClearBridge API\n- Domain: clearbridgeapi.example.com\n- Business: API infrastructure SaaS\n- Location: Hyderabad, IN\n- Historical snapshot: 170 employees; 16 support agents; approximately 14000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Freshdesk\n- Contact: Demo contact 1, Director of Support\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-08-14\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Freshdesk integration unsupported\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-06-30\n- Last contact: 2026-08-12\n- Completed calls: 4\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nBuyer will not migrate helpdesks or use manual ticket uploads. $36000 was plausible but never approved.\n## Recorded conditions for any future review\nVerify a compatible helpdesk migration or availability of an approved Freshdesk integration.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C09-CALL-01 — 2026-06-30: Support discovery (24 minutes)\n- C09-CALL-02 — 2026-07-14: Integration requirements (33 minutes)\n- C09-CALL-03 — 2026-07-30: Commercial fit check (17 minutes)\n- C09-CALL-04 — 2026-08-12: Integration blocker disposition (10 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

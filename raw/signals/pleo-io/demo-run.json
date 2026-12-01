@@ -1,0 +1,46 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:22:32.819Z",
+  "company": {
+    "id": "pleo-io",
+    "name": "Pleo",
+    "domain": "pleo.io"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "pleo-io-funding",
+        "date": "2026-11-14",
+        "dateBasis": "source",
+        "summary": "Pleo Stock Price, Valuation & News",
+        "url": "https://stockanalysis.com/private/pleo"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "pleo-io-hiring",
+        "date": "2026-11-16",
+        "dateBasis": "source",
+        "summary": "Customer Support Specialist (Danish Speaking) | Careers - Pleo",
+        "url": "https://www.pleo.io/en/careers/positions/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03"
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "tideworks-example-com",
+  "name": "TideWorks",
+  "domain": "tideworks.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "COO"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "COO"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C19 | TideWorks — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-08-31",
+    "blocker": "unknown",
+    "reason": "Strategic transaction review halted new vendors",
+    "details": "Buyer declined a full evaluation while a confidential strategic transaction was being reviewed. No details or timeline confirmed.",
+    "revisitCondition": "Confirm whether vendor purchasing has reopened and identify the current decision-maker.",
+    "firstContact": "2026-08-28",
+    "lastContact": "2026-08-28",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C19 | TideWorks — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-08-31",
+      "blocker": "unknown",
+      "reason": "Strategic transaction review halted new vendors",
+      "details": "Buyer declined a full evaluation while a confidential strategic transaction was being reviewed. No details or timeline confirmed.",
+      "revisitCondition": "Confirm whether vendor purchasing has reopened and identify the current decision-maker.",
+      "firstContact": "2026-08-28",
+      "lastContact": "2026-08-28",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-08-28",
+      "title": "[DEMO] C19-CALL-01 | 2026-08-28 | Strategic review qualification",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C19-CALL-01\n- Account: TideWorks (C19)\n- Historical date: 2026-08-28, 10:00 (Europe/Paris)\n- Duration: 19 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C19 | TideWorks — RelayPilot AI\n## Call notes\nDemo contact 1 manages an eight-person support team handling roughly 4.5k Zendesk tickets monthly. Repetitive onboarding queries are a possible use case, but she stopped the commercial discussion to say new vendors are on hold during a confidential strategic transaction review. Declined to identify another company or give timing. Asked us not to start a full evaluation now. Shared $24k indicative pricing only; no proposal approved.\n## SDR notes — Demo SDR 1\nSingle-call loss with limited discovery. Do not invent acquisition details, buying authority after the transaction, or urgency. This is a contact-reported procurement hold, not public news evidence.\n## Agreed next step at the time\nClose Lost; requalify if purchasing reopens. No recurring meeting.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-08-31",
+      "title": "[DEMO] C19 | 2026-08-31 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: TideWorks\n- Domain: tideworks.example.com\n- Business: Customer education SaaS\n- Location: Paris, FR\n- Historical snapshot: 80 employees; 8 support agents; approximately 4500 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, COO\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-08-31\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Strategic transaction review halted new vendors\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-08-28\n- Last contact: 2026-08-28\n- Completed calls: 1\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nBuyer declined a full evaluation while a confidential strategic transaction was being reviewed. No details or timeline confirmed.\n## Recorded conditions for any future review\nConfirm whether vendor purchasing has reopened and identify the current decision-maker.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C19-CALL-01 — 2026-08-28: Strategic review qualification (19 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

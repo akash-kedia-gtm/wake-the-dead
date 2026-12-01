@@ -1,0 +1,32 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:23:00.346Z",
+  "company": {
+    "id": "shopify-com",
+    "name": "Shopify",
+    "domain": "shopify.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

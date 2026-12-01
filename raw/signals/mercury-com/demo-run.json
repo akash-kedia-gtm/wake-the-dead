@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:22:08.321Z",
+  "company": {
+    "id": "mercury-com",
+    "name": "Mercury",
+    "domain": "mercury.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "mercury-com-funding",
+        "date": "2026-11-16",
+        "dateBasis": "source",
+        "summary": "#startupbanking #mercury #fundraising #fintech #founders #fundraise | Fundraise.vc",
+        "url": "https://www.linkedin.com/posts/fundraisevc_startupbanking-mercury-fundraising-activity-7528019894278381568-r20M"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

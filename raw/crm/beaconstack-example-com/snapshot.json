@@ -1,0 +1,110 @@
+{
+  "id": "beaconstack-example-com",
+  "name": "BeaconStack",
+  "domain": "beaconstack.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "VP of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "VP of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C04 | BeaconStack — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-09-10",
+    "blocker": "unknown",
+    "reason": "Existing competitor contract",
+    "details": "Annual contract with an unnamed support AI vendor runs through 2027-03-31. Buyer does not expect approval for overlapping subscriptions.",
+    "revisitCondition": "Buyer suggested comparison in February 2027 ahead of renewal; no early-termination evidence.",
+    "firstContact": "2026-06-18",
+    "lastContact": "2026-09-09",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C04 | BeaconStack — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-09-10",
+      "blocker": "unknown",
+      "reason": "Existing competitor contract",
+      "details": "Annual contract with an unnamed support AI vendor runs through 2027-03-31. Buyer does not expect approval for overlapping subscriptions.",
+      "revisitCondition": "Buyer suggested comparison in February 2027 ahead of renewal; no early-termination evidence.",
+      "firstContact": "2026-06-18",
+      "lastContact": "2026-09-09",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-06-18",
+      "title": "[DEMO] C04-CALL-01 | 2026-06-18 | Initial vendor comparison",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-01\n- Account: BeaconStack (C04)\n- Historical date: 2026-06-18, 11:00 (America/Chicago)\n- Duration: 22 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nDemo contact 1 is reviewing support AI options informally. Existing unnamed vendor drafts replies in Zendesk, but agents often rewrite troubleshooting steps. She asked us not to contact the vendor or infer contract details from the tool. Twenty-six agents and roughly 22k monthly tickets. No active tender was confirmed.\n## SDR notes — Demo SDR 1\nExploration rather than an open replacement project. Need contract dates and what acceptable answer quality means.\n## Agreed next step at the time\nShare a short comparison workflow and request anonymised examples.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-02",
+      "title": "[DEMO] C04-CALL-02 | 2026-07-02 | Source-grounded draft demo",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-02\n- Account: BeaconStack (C04)\n- Historical date: 2026-07-02, 10:00 (America/Chicago)\n- Duration: 41 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nDemo contact 1 liked seeing source references and agent review. Two examples needed a version-specific document; agreed to revisit them rather than declare a win. She asked if old tickets could be excluded from sources. We described scope controls but did not connect their Zendesk. Her team could provide a redacted set if this became a real evaluation.\n## SDR notes — Demo SDR 1\nTechnical interest, no permission for a production integration. No measured comparison with incumbent yet.\n## Agreed next step at the time\nAgree an evaluation checklist.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-07-16",
+      "title": "[DEMO] C04-CALL-03 | 2026-07-16 | Evaluation requirements",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-03\n- Account: BeaconStack (C04)\n- Historical date: 2026-07-16, 13:30 (America/Chicago)\n- Duration: 28 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nDiscussed accuracy, escalation behaviour and auditability. Demo contact 1 said a different tool would need to improve the current workflow enough to justify retraining agents. She has not asked finance for incremental spend. Asked to see the $36k annual option before deciding whether to involve procurement.\n## SDR notes — Demo SDR 1\nNeed a business case beyond a good demo. Contract availability is still unknown.\n## Agreed next step at the time\nSend commercial outline and confirm renewal window.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-08-06",
+      "title": "[DEMO] C04-CALL-04 | 2026-08-06 | Contract timing discovered",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-04\n- Account: BeaconStack (C04)\n- Historical date: 2026-08-06, 11:30 (America/Chicago)\n- Duration: 19 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nDemo contact 1 confirmed current vendor contract ends 31 March 2027. No expected refund for early termination. She does not want overlapping subscriptions. We asked if a small paid pilot could be an exception; she doubted it but said she would check. Vendor identity still not shared.\n## SDR notes — Demo SDR 1\nContract timing is now the primary barrier. Do not interpret dissatisfaction as a ready-to-buy signal.\n## Agreed next step at the time\nDemo contact 1 to check policy on pilot overlap.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-08-25",
+      "title": "[DEMO] C04-CALL-05 | 2026-08-25 | Overlap approval declined",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-05\n- Account: BeaconStack (C04)\n- Historical date: 2026-08-25, 10:30 (America/Chicago)\n- Duration: 12 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nFinance will not support a second support AI subscription this year, according to Demo contact 1. She asked whether a comparison could begin next February. We can revisit scope then; did not reserve implementation capacity or offer free production access. Existing vendor remains in place.\n## SDR notes — Demo SDR 1\nA funding event would not establish contract cancellation. Keep the February comparison window, not a generic 30-day follow-up.\n## Agreed next step at the time\nOne final timing confirmation in September.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-6",
+      "date": "2026-09-09",
+      "title": "[DEMO] C04-CALL-06 | 2026-09-09 | Renewal-window disposition",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C04-CALL-06\n- Account: BeaconStack (C04)\n- Historical date: 2026-09-09, 11:00 (America/Chicago)\n- Duration: 10 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C04 | BeaconStack — RelayPilot AI\n## Call notes\nDemo contact 1 confirmed February 2027 is the earliest useful comparison window ahead of 31 March expiry. She asked us to send the current outline once, then pause outreach. Nothing signed and no pilot started. She may invite other vendors at renewal.\n## SDR notes — Demo SDR 1\nClose current opportunity Lost: incumbent agreement. A future review is possible but not booked or exclusive.\n## Agreed next step at the time\nEarliest buyer-suggested review February 2027.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-7",
+      "date": "2026-09-10",
+      "title": "[DEMO] C04 | 2026-09-10 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: BeaconStack\n- Domain: beaconstack.example.com\n- Business: Developer observability SaaS\n- Location: Austin, US\n- Historical snapshot: 260 employees; 26 support agents; approximately 22000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, VP of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-09-10\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Existing competitor contract\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-06-18\n- Last contact: 2026-09-09\n- Completed calls: 6\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nAnnual contract with an unnamed support AI vendor runs through 2027-03-31. Buyer does not expect approval for overlapping subscriptions.\n## Recorded conditions for any future review\nBuyer suggested comparison in February 2027 ahead of renewal; no early-termination evidence.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C04-CALL-01 — 2026-06-18: Initial vendor comparison (22 minutes)\n- C04-CALL-02 — 2026-07-02: Source-grounded draft demo (41 minutes)\n- C04-CALL-03 — 2026-07-16: Evaluation requirements (28 minutes)\n- C04-CALL-04 — 2026-08-06: Contract timing discovered (19 minutes)\n- C04-CALL-05 — 2026-08-25: Overlap approval declined (12 minutes)\n- C04-CALL-06 — 2026-09-09: Renewal-window disposition (10 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "quillforge-example-com",
+  "name": "QuillForge AI",
+  "domain": "quillforge.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "CFO"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "CFO"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C13 | QuillForge AI — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-09-28",
+    "blocker": "unknown",
+    "reason": "Annual budget cap below proposal",
+    "details": "CFO would consider a maximum $18000 annual commitment. RelayPilot Team is $24000; no approved exception or purchase order.",
+    "revisitCondition": "Buyer must explicitly approve a larger support tooling budget or an approved commercial fit.",
+    "firstContact": "2026-07-07",
+    "lastContact": "2026-09-25",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C13 | QuillForge AI — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-09-28",
+      "blocker": "unknown",
+      "reason": "Annual budget cap below proposal",
+      "details": "CFO would consider a maximum $18000 annual commitment. RelayPilot Team is $24000; no approved exception or purchase order.",
+      "revisitCondition": "Buyer must explicitly approve a larger support tooling budget or an approved commercial fit.",
+      "firstContact": "2026-07-07",
+      "lastContact": "2026-09-25",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-07-07",
+      "title": "[DEMO] C13-CALL-01 | 2026-07-07 | Finance-led discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-01\n- Account: QuillForge AI (C13)\n- Historical date: 2026-07-07, 11:00 (Asia/Kolkata)\n- Duration: 22 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nDemo contact 1 is reviewing software costs as QuillForge grows. Fifteen support agents and around 11k Zendesk tickets/month. She wants assistance with repeated subscription and workspace-permission questions, but asked for measurable benefit rather than an AI story. Said she has authority over annual spend; no approved budget amount shared.\n## SDR notes — Demo SDR 1\nCFO is the contact, so economic authority is clearer than operational ownership. Need support team input; do not invent their endorsement.\n## Agreed next step at the time\nSend a narrow example and scope discussion.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-21",
+      "title": "[DEMO] C13-CALL-02 | 2026-07-21 | Workflow review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-02\n- Account: QuillForge AI (C13)\n- Historical date: 2026-07-21, 14:30 (Asia/Kolkata)\n- Duration: 38 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nDemo contact 1 brought feedback from the support lead but the lead did not attend. Requests often need both billing policy and product instructions. Demonstrated source references and human review; Demo contact 1 asked how errors would be measured. Agreed that a small redacted sample should be scored manually before any purchase decision. No production access requested.\n## SDR notes — Demo SDR 1\nIndirect user input. Evaluation needs an agreed sample and rubric, not just CFO enthusiasm.\n## Agreed next step at the time\nShare sample checklist and Team plan pricing.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-08-04",
+      "title": "[DEMO] C13-CALL-03 | 2026-08-04 | Commercial fit discussion",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-03\n- Account: QuillForge AI (C13)\n- Historical date: 2026-08-04, 10:00 (Asia/Kolkata)\n- Duration: 25 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nShared $24k annual Team proposal. Demo contact 1 said her current ceiling for a new support platform is $18k all-in. Asked for a monthly option; explained annual terms. She will examine whether existing spend can be removed. Did not authorise a pilot fee or say that a larger budget was available.\n## SDR notes — Demo SDR 1\nSpecific budget gap, not a general reluctance to buy. No discount approved; don't imply an $18k offer exists.\n## Agreed next step at the time\nDemo contact 1 to review offsets and send redacted examples.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-08-20",
+      "title": "[DEMO] C13-CALL-04 | 2026-08-20 | Sample review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-04\n- Account: QuillForge AI (C13)\n- Historical date: 2026-08-20, 11:30 (Asia/Kolkata)\n- Duration: 31 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nReviewed eight redacted examples together. Demo contact 1 thought several drafts would shorten research but questioned two policy references. Agreed source updates were needed. No baseline handling-time data, so we did not convert results into savings. She still wanted to solve the annual price gap before engaging the team further.\n## SDR notes — Demo SDR 1\nSmall synthetic-deal evaluation, not proof of production ROI. Interest did not change the stated $18k cap.\n## Agreed next step at the time\nSend clarification on source maintenance; await budget review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-09-10",
+      "title": "[DEMO] C13-CALL-05 | 2026-09-10 | Budget reconciliation",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-05\n- Account: QuillForge AI (C13)\n- Historical date: 2026-09-10, 15:00 (Asia/Kolkata)\n- Duration: 14 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nDemo contact 1 could not identify enough overlapping spend to fund $24k. She asked whether pricing was about to change; no revised offer or committed roadmap provided. Discussed reducing initial scope, but she would still need the actual annual amount to fit the approved cap. No purchase order or procurement request.\n## SDR notes — Demo SDR 1\nDo not forecast a deal at list price when the known cap remains lower. Financing may create a review opportunity but would need a new budget decision.\n## Agreed next step at the time\nOne final check after finance planning.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-6",
+      "date": "2026-09-25",
+      "title": "[DEMO] C13-CALL-06 | 2026-09-25 | Budget decision",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C13-CALL-06\n- Account: QuillForge AI (C13)\n- Historical date: 2026-09-25, 10:30 (Asia/Kolkata)\n- Duration: 10 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C13 | QuillForge AI — RelayPilot AI\n## Call notes\nCap remains $18k for the current plan. Demo contact 1 said the product is interesting but will not proceed at $24k annually. She is open to a conversation if her approved tooling budget changes or we have a genuinely approved commercial fit. No agreement to revisit on a particular funding date.\n## SDR notes — Demo SDR 1\nClose Lost: annual budget gap. No contract at $18k was offered. Keep product evaluation issues visible as follow-up questions if budget later changes.\n## Agreed next step at the time\nNo scheduled follow-up.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-7",
+      "date": "2026-09-28",
+      "title": "[DEMO] C13 | 2026-09-28 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: QuillForge AI\n- Domain: quillforge.example.com\n- Business: AI writing and knowledge SaaS\n- Location: Mumbai, IN\n- Historical snapshot: 160 employees; 15 support agents; approximately 11000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, CFO\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-09-28\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Annual budget cap below proposal\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-07-07\n- Last contact: 2026-09-25\n- Completed calls: 6\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nCFO would consider a maximum $18000 annual commitment. RelayPilot Team is $24000; no approved exception or purchase order.\n## Recorded conditions for any future review\nBuyer must explicitly approve a larger support tooling budget or an approved commercial fit.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C13-CALL-01 — 2026-07-07: Finance-led discovery (22 minutes)\n- C13-CALL-02 — 2026-07-21: Workflow review (38 minutes)\n- C13-CALL-03 — 2026-08-04: Commercial fit discussion (25 minutes)\n- C13-CALL-04 — 2026-08-20: Sample review (31 minutes)\n- C13-CALL-05 — 2026-09-10: Budget reconciliation (14 minutes)\n- C13-CALL-06 — 2026-09-25: Budget decision (10 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

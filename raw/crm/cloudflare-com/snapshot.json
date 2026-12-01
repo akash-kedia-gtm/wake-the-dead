@@ -1,0 +1,70 @@
+{
+  "id": "cloudflare-com",
+  "name": "Cloudflare",
+  "domain": "cloudflare.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Support Operations Lead"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Support Operations Lead"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C39 | Cloudflare — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-23",
+    "blocker": "owner",
+    "reason": "No implementation owner",
+    "details": "In this fictional scenario the pilot was paused because nobody could own rollout, review answer quality, and maintain source documentation.",
+    "revisitCondition": "Revisit once a named Support Operations owner can maintain the knowledge base and own rollout.",
+    "firstContact": "2026-10-21",
+    "lastContact": "2026-10-21",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C39 | Cloudflare — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-23",
+      "blocker": "owner",
+      "reason": "No implementation owner",
+      "details": "In this fictional scenario the pilot was paused because nobody could own rollout, review answer quality, and maintain source documentation.",
+      "revisitCondition": "Revisit once a named Support Operations owner can maintain the knowledge base and own rollout.",
+      "firstContact": "2026-10-21",
+      "lastContact": "2026-10-21",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-10-21",
+      "title": "[DEMO] C39 | 2026-10-21 | Discovery call",
+      "summary": "**SYNTHETIC CRM DEMO. THIS CONTACT AND CONVERSATION ARE FICTIONAL.**\n## Call notes\nThe demo buyer described escalating technical customer support incidents as the first workflow to evaluate. We walked through source-linked replies and human review. In this fictional scenario the pilot was paused because nobody could own rollout, review answer quality, and maintain source documentation.\n## SDR notes\nDemo SDR 1 proposed a narrow pilot and asked who would own it. Revisit once a named Support Operations owner can maintain the knowledge base and own rollout.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-23",
+      "title": "[DEMO] C39 | 2026-10-23 | Closed-lost summary",
+      "summary": "**SYNTHETIC CRM DEMO. THIS OPPORTUNITY AND SALES HISTORY ARE FICTIONAL.**\n## Why the deal closed lost\nNo implementation owner. In this fictional scenario the pilot was paused because nobody could own rollout, review answer quality, and maintain source documentation.\n## Revisit condition\nRevisit once a named Support Operations owner can maintain the knowledge base and own rollout.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

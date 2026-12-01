@@ -1,0 +1,86 @@
+{
+  "id": "summitdesk-example-com",
+  "name": "SummitDesk",
+  "domain": "summitdesk.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Director of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Director of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C10 | SummitDesk — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-11-12",
+    "blocker": "unknown",
+    "reason": "Implementation change freeze",
+    "details": "Major product migration blocks new support tooling until at least 2026-12-15; date depends on migration progress.",
+    "revisitCondition": "Earliest review 2026-12-15, subject to buyer confirming the change freeze has ended.",
+    "firstContact": "2026-10-07",
+    "lastContact": "2026-11-10",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C10 | SummitDesk — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-11-12",
+      "blocker": "unknown",
+      "reason": "Implementation change freeze",
+      "details": "Major product migration blocks new support tooling until at least 2026-12-15; date depends on migration progress.",
+      "revisitCondition": "Earliest review 2026-12-15, subject to buyer confirming the change freeze has ended.",
+      "firstContact": "2026-10-07",
+      "lastContact": "2026-11-10",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-10-07",
+      "title": "[DEMO] C10-CALL-01 | 2026-10-07 | Migration workload discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C10-CALL-01\n- Account: SummitDesk (C10)\n- Historical date: 2026-10-07, 10:30 (America/Toronto)\n- Duration: 27 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C10 | SummitDesk — RelayPilot AI\n## Call notes\nDemo contact 1 is moving customers onto a revised product. Twenty support agents are handling roughly 18k tickets/month and repeat migration questions are rising. He wants consistent draft answers tied to approved migration guidance. Asked if deployment could be completed within weeks; explained dependencies before agreeing any timeline.\n## SDR notes — Demo SDR 1\nUseful problem, but migration may also limit implementation capacity. Need change-control dates.\n## Agreed next step at the time\nDemo the migration queue and discuss approval.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-23",
+      "title": "[DEMO] C10-CALL-02 | 2026-10-23 | Queue demo and change control",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C10-CALL-02\n- Account: SummitDesk (C10)\n- Historical date: 2026-10-23, 11:00 (America/Toronto)\n- Duration: 36 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C10 | SummitDesk — RelayPilot AI\n## Call notes\nDemo contact 1 liked the draft review but said new Zendesk apps need approval during the migration. Leadership has a change freeze through at least 15 December. His team can provide documentation, but cannot authorise production changes now. Did not agree to a workaround outside Zendesk. Annual $36k is unapproved.\n## SDR notes — Demo SDR 1\nA strong need and an implementation freeze coexist. Do not interpret urgency as permission to bypass change control.\n## Agreed next step at the time\nDemo contact 1 to check whether evaluation can occur without implementation.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-11-10",
+      "title": "[DEMO] C10-CALL-03 | 2026-11-10 | Freeze remains in place",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C10-CALL-03\n- Account: SummitDesk (C10)\n- Historical date: 2026-11-10, 14:30 (America/Toronto)\n- Duration: 12 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C10 | SummitDesk — RelayPilot AI\n## Call notes\nDemo contact 1 confirmed no new support-system implementations before at least 15 December; timeline may extend if migration slips. He does not want a pilot consuming the leads' time now. Open to reassessing afterwards, subject to workload and approval. No meeting booked or budget reserved.\n## SDR notes — Demo SDR 1\nClose Lost on timing/capacity. The date is an earliest review point, not a scheduled restart. Product launch news might increase workload without lifting the freeze.\n## Agreed next step at the time\nEarliest possible review after 15 December, if confirmed by buyer.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-11-12",
+      "title": "[DEMO] C10 | 2026-11-12 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: SummitDesk\n- Domain: summitdesk.example.com\n- Business: Project collaboration SaaS\n- Location: Toronto, CA\n- Historical snapshot: 210 employees; 20 support agents; approximately 18000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, Director of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-11-12\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Implementation change freeze\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-10-07\n- Last contact: 2026-11-10\n- Completed calls: 3\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nMajor product migration blocks new support tooling until at least 2026-12-15; date depends on migration progress.\n## Recorded conditions for any future review\nEarliest review 2026-12-15, subject to buyer confirming the change freeze has ended.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C10-CALL-01 — 2026-10-07: Migration workload discovery (27 minutes)\n- C10-CALL-02 — 2026-10-23: Queue demo and change control (36 minutes)\n- C10-CALL-03 — 2026-11-10: Freeze remains in place (12 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:21:41.115Z",
+  "company": {
+    "id": "zapier-com",
+    "name": "Zapier",
+    "domain": "zapier.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "zapier-com-funding",
+        "date": "2026-11-26",
+        "dateBasis": "source",
+        "summary": "Zapier Stock Price, Valuation & News",
+        "url": "https://stockanalysis.com/private/zapier"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}

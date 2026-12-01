@@ -1,0 +1,70 @@
+{
+  "id": "mosaicgrid-example-com",
+  "name": "MosaicGrid",
+  "domain": "mosaicgrid.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Head of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Head of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C11 | MosaicGrid — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-11-06",
+    "blocker": "unknown",
+    "reason": "Requested no further sales follow-up",
+    "details": "Buyer selected another direction and explicitly asked to be removed from sales follow-up. Vendor and renewal date unknown.",
+    "revisitCondition": "No sales follow-up unless the prospect explicitly changes the request.",
+    "firstContact": "2026-11-06",
+    "lastContact": "2026-11-06",
+    "doNotContact": true,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C11 | MosaicGrid — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-11-06",
+      "blocker": "unknown",
+      "reason": "Requested no further sales follow-up",
+      "details": "Buyer selected another direction and explicitly asked to be removed from sales follow-up. Vendor and renewal date unknown.",
+      "revisitCondition": "No sales follow-up unless the prospect explicitly changes the request.",
+      "firstContact": "2026-11-06",
+      "lastContact": "2026-11-06",
+      "doNotContact": true,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-11-06",
+      "title": "[DEMO] C11-CALL-01 | 2026-11-06 | Inbound enquiry and qualification",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C11-CALL-01\n- Account: MosaicGrid (C11)\n- Historical date: 2026-11-06, 10:00 (Asia/Singapore)\n- Duration: 16 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C11 | MosaicGrid — RelayPilot AI\n## Call notes\nDemo contact 1 had asked for an overview while comparing options. Ten agents use Intercom, with around 8k tickets/month. After a brief walkthrough she said the company had selected a different direction. Declined to name the vendor or discuss contract terms. Explicitly asked to be removed from sales follow-up. No future review date or permission for periodic updates.\n## SDR notes — Demo SDR 1\nClose Lost and record the no-follow-up request. We do not know which solution was chosen. Company funding or hiring does not cancel the contact's instruction.\n## Agreed next step at the time\nNo further sales follow-up unless Demo contact 1 explicitly changes the request.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-11-06",
+      "title": "[DEMO] C11 | 2026-11-06 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: MosaicGrid\n- Domain: mosaicgrid.example.com\n- Business: Data workflow SaaS\n- Location: Singapore, SG\n- Historical snapshot: 125 employees; 10 support agents; approximately 8000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom\n- Contact: Demo contact 1, Head of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-11-06\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Requested no further sales follow-up\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-11-06\n- Last contact: 2026-11-06\n- Completed calls: 1\n- Do not contact request: Yes — explicit request recorded in call history\nBuyer selected another direction and explicitly asked to be removed from sales follow-up. Vendor and renewal date unknown.\n## Recorded conditions for any future review\nNo sales follow-up unless the prospect explicitly changes the request.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C11-CALL-01 — 2026-11-06: Inbound enquiry and qualification (16 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

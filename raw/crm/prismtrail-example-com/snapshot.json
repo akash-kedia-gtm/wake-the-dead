@@ -1,0 +1,102 @@
+{
+  "id": "prismtrail-example-com",
+  "name": "PrismTrail",
+  "domain": "prismtrail.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "VP of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "VP of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C20 | PrismTrail — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-11-03",
+    "blocker": "unknown",
+    "reason": "Multilingual pilot quality below acceptance bar",
+    "details": "Pilot drafts did not meet the agreed bar for Spanish and Portuguese support. No production deployment or contract.",
+    "revisitCondition": "Evidence of language-quality improvement and a newly agreed validation set is required; growth alone is insufficient.",
+    "firstContact": "2026-08-19",
+    "lastContact": "2026-10-30",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C20 | PrismTrail — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-11-03",
+      "blocker": "unknown",
+      "reason": "Multilingual pilot quality below acceptance bar",
+      "details": "Pilot drafts did not meet the agreed bar for Spanish and Portuguese support. No production deployment or contract.",
+      "revisitCondition": "Evidence of language-quality improvement and a newly agreed validation set is required; growth alone is insufficient.",
+      "firstContact": "2026-08-19",
+      "lastContact": "2026-10-30",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-08-19",
+      "title": "[DEMO] C20-CALL-01 | 2026-08-19 | Multilingual support discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C20-CALL-01\n- Account: PrismTrail (C20)\n- Historical date: 2026-08-19, 10:30 (Europe/Lisbon)\n- Duration: 27 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C20 | PrismTrail — RelayPilot AI\n## Call notes\nDemo contact 1's 17 agents handle around 16k Intercom tickets/month. Approximately a third are in Spanish or Portuguese, according to his estimate. Asked if draft quality is consistent across these languages. Explained that coverage must be tested on their use cases; did not promise parity with English. He would not accept a tool that only helps a small unrepresentative sample.\n## SDR notes — Demo SDR 1\nLanguage mix is a core requirement, not an optional feature. Need a validation set before financial claims.\n## Agreed next step at the time\nAgree a redacted multilingual sample.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-09-02",
+      "title": "[DEMO] C20-CALL-02 | 2026-09-02 | Evaluation design",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C20-CALL-02\n- Account: PrismTrail (C20)\n- Historical date: 2026-09-02, 11:00 (Europe/Lisbon)\n- Duration: 36 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C20 | PrismTrail — RelayPilot AI\n## Call notes\nDemo contact 1 proposed redacted tickets with policy, billing and troubleshooting questions across three languages. Agreed human reviewers would check factual correctness and whether drafts could be used with limited edits. A potentially misleading policy answer is a blocking failure, even if fluent. No production deployment; trial material restricted to agreed examples.\n## SDR notes — Demo SDR 1\nAcceptance criteria focus on correctness, not writing style. Need results recorded per language rather than one average.\n## Agreed next step at the time\nRun the limited sample review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-09-23",
+      "title": "[DEMO] C20-CALL-03 | 2026-09-23 | First sample results",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C20-CALL-03\n- Account: PrismTrail (C20)\n- Historical date: 2026-09-23, 14:00 (Europe/Lisbon)\n- Duration: 42 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C20 | PrismTrail — RelayPilot AI\n## Call notes\nEnglish examples were generally easier to use. Reviewers flagged Spanish billing answers that softened an important policy condition and Portuguese drafts with inconsistent terminology. Demo contact 1 said fluency was not the problem; agents would need to recheck substance. We agreed to correct sources and review the failed categories, not call the pilot successful.\n## SDR notes — Demo SDR 1\nKeep failures visible. This small sample does not support a production ROI claim. Annual $36k remains contingent on acceptable language quality.\n## Agreed next step at the time\nPrepare a second pass on failed categories.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-10-14",
+      "title": "[DEMO] C20-CALL-04 | 2026-10-14 | Second review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C20-CALL-04\n- Account: PrismTrail (C20)\n- Historical date: 2026-10-14, 10:00 (Europe/Lisbon)\n- Duration: 28 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C20 | PrismTrail — RelayPilot AI\n## Call notes\nTerminology improved after source updates, but reviewers still found material policy problems in multilingual drafts. Demo contact 1 does not want agents spending the same time validating an answer as writing it. Asked whether English-only rollout would be viable; he said splitting the workflow could add complexity and he needs to evaluate that separately.\n## SDR notes — Demo SDR 1\nDo not recast the original multilingual evaluation as a pass because a narrower idea was discussed. No agreed English-only scope or price.\n## Agreed next step at the time\nDemo contact 1 to decide whether any narrower project is worth pursuing.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-10-30",
+      "title": "[DEMO] C20-CALL-05 | 2026-10-30 | Pilot declined",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C20-CALL-05\n- Account: PrismTrail (C20)\n- Historical date: 2026-10-30, 11:30 (Europe/Lisbon)\n- Duration: 12 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C20 | PrismTrail — RelayPilot AI\n## Call notes\nDemo contact 1 declined the current proposal because multilingual quality remained below the agreed bar. He has not selected another vendor and would consider retesting if there is evidence of relevant improvement. No production rollout, contract or measured savings. English-only idea was not approved.\n## SDR notes — Demo SDR 1\nClose Lost: failed acceptance criteria. Hiring or funding does not remove the quality issue. A future evaluation needs fresh representative examples and buyer agreement.\n## Agreed next step at the time\nNo next meeting. Retest only with a new evidence-based case.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-6",
+      "date": "2026-11-03",
+      "title": "[DEMO] C20 | 2026-11-03 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: PrismTrail\n- Domain: prismtrail.example.com\n- Business: Product analytics SaaS\n- Location: Lisbon, PT\n- Historical snapshot: 200 employees; 17 support agents; approximately 16000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom\n- Contact: Demo contact 1, VP of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-11-03\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Multilingual pilot quality below acceptance bar\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-08-19\n- Last contact: 2026-10-30\n- Completed calls: 5\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nPilot drafts did not meet the agreed bar for Spanish and Portuguese support. No production deployment or contract.\n## Recorded conditions for any future review\nEvidence of language-quality improvement and a newly agreed validation set is required; growth alone is insufficient.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C20-CALL-01 — 2026-08-19: Multilingual support discovery (27 minutes)\n- C20-CALL-02 — 2026-09-02: Evaluation design (36 minutes)\n- C20-CALL-03 — 2026-09-23: First sample results (42 minutes)\n- C20-CALL-04 — 2026-10-14: Second review (28 minutes)\n- C20-CALL-05 — 2026-10-30: Pilot declined (12 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

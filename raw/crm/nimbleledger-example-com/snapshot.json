@@ -1,0 +1,78 @@
+{
+  "id": "nimbleledger-example-com",
+  "name": "NimbleLedger",
+  "domain": "nimbleledger.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Founder"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Founder"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C17 | NimbleLedger — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-12",
+    "blocker": "unknown",
+    "reason": "Self-service content prioritised over new tooling",
+    "details": "Founder chose a help-centre rewrite for mostly simple onboarding questions. Current support team and volume below target thresholds.",
+    "revisitCondition": "Verify that content work no longer addresses the need and that operational complexity justifies a platform.",
+    "firstContact": "2026-09-18",
+    "lastContact": "2026-10-09",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C17 | NimbleLedger — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-12",
+      "blocker": "unknown",
+      "reason": "Self-service content prioritised over new tooling",
+      "details": "Founder chose a help-centre rewrite for mostly simple onboarding questions. Current support team and volume below target thresholds.",
+      "revisitCondition": "Verify that content work no longer addresses the need and that operational complexity justifies a platform.",
+      "firstContact": "2026-09-18",
+      "lastContact": "2026-10-09",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-09-18",
+      "title": "[DEMO] C17-CALL-01 | 2026-09-18 | Founder fit discussion",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C17-CALL-01\n- Account: NimbleLedger (C17)\n- Historical date: 2026-09-18, 09:30 (Australia/Melbourne)\n- Duration: 22 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C17 | NimbleLedger — RelayPilot AI\n## Call notes\nDemo contact 1 has six support people and around 2.4k monthly tickets, mostly basic setup and bank-feed questions. Intercom is in place. His team is rewriting the help centre, and he wants to see whether that reduces repeat questions before adding software. Annual $24k would be meaningful at their current size.\n## SDR notes — Demo SDR 1\nBelow our usual team and volume thresholds. Need evidence that source content alone will not address the problem; avoid forcing an automation business case.\n## Agreed next step at the time\nDemo contact 1 to review top question categories.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-09",
+      "title": "[DEMO] C17-CALL-02 | 2026-10-09 | Content-first decision",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C17-CALL-02\n- Account: NimbleLedger (C17)\n- Historical date: 2026-10-09, 11:00 (Australia/Melbourne)\n- Duration: 13 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C17 | NimbleLedger — RelayPilot AI\n## Call notes\nDemo contact 1 reviewed the categories and decided to prioritise the help-centre rewrite this quarter. No separate platform budget requested. He did not reject AI permanently but asked us to stop the active proposal. Would reconsider if more complex customers change the support problem; no enterprise launch was confirmed.\n## SDR notes — Demo SDR 1\nClose Lost: alternative priority and limited current need. A later product launch could change complexity, but customer count or funding alone would not establish it.\n## Agreed next step at the time\nNo scheduled review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-10-12",
+      "title": "[DEMO] C17 | 2026-10-12 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: NimbleLedger\n- Domain: nimbleledger.example.com\n- Business: SMB accounting SaaS\n- Location: Melbourne, AU\n- Historical snapshot: 70 employees; 6 support agents; approximately 2400 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom\n- Contact: Demo contact 1, Founder\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-10-12\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Self-service content prioritised over new tooling\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-09-18\n- Last contact: 2026-10-09\n- Completed calls: 2\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nFounder chose a help-centre rewrite for mostly simple onboarding questions. Current support team and volume below target thresholds.\n## Recorded conditions for any future review\nVerify that content work no longer addresses the need and that operational complexity justifies a platform.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C17-CALL-01 — 2026-09-18: Founder fit discussion (22 minutes)\n- C17-CALL-02 — 2026-10-09: Content-first decision (13 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

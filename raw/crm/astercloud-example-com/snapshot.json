@@ -1,0 +1,102 @@
+{
+  "id": "astercloud-example-com",
+  "name": "AsterCloud",
+  "domain": "astercloud.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "VP of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "VP of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C01 | AsterCloud — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-09-21",
+    "blocker": "budget",
+    "reason": "Budget freeze pending financing",
+    "details": "Finance paused new software commitments; pilot never began. No competitor selected according to Demo contact 1. Implementation owner and baseline remain unconfirmed.",
+    "revisitCondition": "Reassess after financing concludes and the buyer confirms that support tooling can be considered.",
+    "firstContact": "2026-07-28",
+    "lastContact": "2026-09-18",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C01 | AsterCloud — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-09-21",
+      "blocker": "budget",
+      "reason": "Budget freeze pending financing",
+      "details": "Finance paused new software commitments; pilot never began. No competitor selected according to Demo contact 1. Implementation owner and baseline remain unconfirmed.",
+      "revisitCondition": "Reassess after financing concludes and the buyer confirms that support tooling can be considered.",
+      "firstContact": "2026-07-28",
+      "lastContact": "2026-09-18",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-07-28",
+      "title": "[DEMO] C01-CALL-01 | 2026-07-28 | Initial discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C01-CALL-01\n- Account: AsterCloud (C01)\n- Historical date: 2026-07-28, 11:00 (Asia/Kolkata)\n- Duration: 18 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C01 | AsterCloud — RelayPilot AI\n## Call notes\nDemo contact 1 manages support across India and US hours: 14 people, including two leads, and around 12k tickets/month. She needs to check the Zendesk export for the exact count. Agents hunt through old tickets and Notion before replying; the public help centre is maintained but internal troubleshooting is scattered. Asked about reducing headcount: no, she wants the current team to handle growth without immediately adding another shift. Has looked at Zendesk AI; we did not get into why it was not adopted.\n## SDR notes — Demo SDR 1\nClear operational problem; no budget discussion. Demo contact 1 is interested but too early to call her a champion. Understand the existing Zendesk AI evaluation.\n## Agreed next step at the time\nDemo using anonymised customer tickets; Demo contact 1 to send examples.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-08-11",
+      "title": "[DEMO] C01-CALL-02 | 2026-08-11 | Product demonstration",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C01-CALL-02\n- Account: AsterCloud (C01)\n- Historical date: 2026-08-11, 14:00 (Asia/Kolkata)\n- Duration: 43 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR); RelayPilot solutions consultant\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C01 | AsterCloud — RelayPilot AI\n## Call notes\nUsed six anonymised tickets Demo contact 1 sent. Four drafts broadly usable with edits; two used an older product version, which Demo contact 1 caught. She liked seeing the supporting knowledge source next to each draft. Most questions were about content ownership, corrections and starting with one queue. Explained human review and knowledge preparation. Shared the $36k annual Growth proposal. Her response was that it was not impossible but she would need an internal case.\n## SDR notes — Demo SDR 1\nStrong engagement with source visibility. Version accuracy is a preparation issue to validate, not a solved capability. Pricing reaction is not budget approval.\n## Agreed next step at the time\nScope a limited pilot and establish its owner.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-08-26",
+      "title": "[DEMO] C01-CALL-03 | 2026-08-26 | Pilot scoping",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C01-CALL-03\n- Account: AsterCloud (C01)\n- Historical date: 2026-08-26, 15:30 (Asia/Kolkata)\n- Duration: 29 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C01 | AsterCloud — RelayPilot AI\n## Call notes\nDemo contact 1 proposed the account-access queue because it is repetitive and lower risk than technical troubleshooting. A team lead may review drafts, but availability is not confirmed. Onboarding documentation is being revised in September; she prefers using the new material. Discussed handling time and substantial draft rewrites as possible measures. No reliable baseline or acceptance threshold agreed. Demo contact 1 recommends, COO approves the case, finance signs off on the commitment.\n## SDR notes — Demo SDR 1\nPlausible pilot scope, tentative owner. Need the baseline before putting financial savings in a proposal. Do not treat a discussed pilot as started.\n## Agreed next step at the time\nSend pilot outline and annual proposal for internal review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-09-08",
+      "title": "[DEMO] C01-CALL-04 | 2026-09-08 | Commercial review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C01-CALL-04\n- Account: AsterCloud (C01)\n- Historical date: 2026-09-08, 16:00 (Asia/Kolkata)\n- Duration: 16 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C01 | AsterCloud — RelayPilot AI\n## Call notes\nDemo contact 1 reviewed the proposal with the COO. The problem is recognised, but finance paused new software commitments while financing discussions continue. She asked about monthly terms; the proposed plan is annual and no exception was agreed. She does not want staff preparing a pilot with no route to purchase and asked us to pause the technical workshop. Asked if financing automatically releases budget: she could not promise that; support tooling still needs approval.\n## SDR notes — Demo SDR 1\nBudget freeze is now explicit. Earlier pricing interest was not available budget. COO support is reported through Demo contact 1; we have not spoken to the COO.\n## Agreed next step at the time\nBrief check-in on 18 September; workshop paused.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-09-18",
+      "title": "[DEMO] C01-CALL-05 | 2026-09-18 | Decision to pause",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C01-CALL-05\n- Account: AsterCloud (C01)\n- Historical date: 2026-09-18, 11:30 (Asia/Kolkata)\n- Duration: 9 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C01 | AsterCloud — RelayPilot AI\n## Call notes\nNo change in spending approval. Demo contact 1 said they will not proceed with the pilot this quarter. Asked whether another vendor was selected: no, keeping the existing process. She is happy to reconnect once financing concludes but asked us to stop weekly follow-ups meanwhile. No firm decision date. Even after financing, priorities need checking with the COO.\n## SDR notes — Demo SDR 1\nClose Lost rather than leave evaluation open. No confirmed competitor loss. Pilot owner and baseline remain unfinished. Financing is a review trigger, not a purchase commitment.\n## Agreed next step at the time\nNo meeting booked. Stop weekly cadence; revisit after a meaningful change.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-6",
+      "date": "2026-09-21",
+      "title": "[DEMO] C01 | 2026-09-21 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: AsterCloud\n- Domain: astercloud.example.com\n- Business: Workflow analytics SaaS\n- Location: Bengaluru, IN\n- Historical snapshot: 140 employees; 14 support agents; approximately 12000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, VP of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-09-21\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Budget freeze pending financing\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-07-28\n- Last contact: 2026-09-18\n- Completed calls: 5\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nFinance paused new software commitments; pilot never began. No competitor selected according to Demo contact 1. Implementation owner and baseline remain unconfirmed.\n## Recorded conditions for any future review\nReassess after financing concludes and the buyer confirms that support tooling can be considered.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C01-CALL-01 — 2026-07-28: Initial discovery (18 minutes)\n- C01-CALL-02 — 2026-08-11: Product demonstration (43 minutes)\n- C01-CALL-03 — 2026-08-26: Pilot scoping (29 minutes)\n- C01-CALL-04 — 2026-09-08: Commercial review (16 minutes)\n- C01-CALL-05 — 2026-09-18: Decision to pause (9 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "harbormetric-example-com",
+  "name": "HarborMetric",
+  "domain": "harbormetric.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Head of Support"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Head of Support"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C07 | HarborMetric — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-02",
+    "blocker": "unknown",
+    "reason": "Leadership chose internal build",
+    "details": "VP of Customer Experience chose an internal engineering project. Contact prefers buying but lacks approval for an external pilot.",
+    "revisitCondition": "Verify an explicit change to build-versus-buy strategy; leadership news alone is not proof.",
+    "firstContact": "2026-08-12",
+    "lastContact": "2026-09-30",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C07 | HarborMetric — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-02",
+      "blocker": "unknown",
+      "reason": "Leadership chose internal build",
+      "details": "VP of Customer Experience chose an internal engineering project. Contact prefers buying but lacks approval for an external pilot.",
+      "revisitCondition": "Verify an explicit change to build-versus-buy strategy; leadership news alone is not proof.",
+      "firstContact": "2026-08-12",
+      "lastContact": "2026-09-30",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-08-12",
+      "title": "[DEMO] C07-CALL-01 | 2026-08-12 | Build versus buy discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C07-CALL-01\n- Account: HarborMetric (C07)\n- Historical date: 2026-08-12, 09:30 (America/Los_Angeles)\n- Duration: 28 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C07 | HarborMetric — RelayPilot AI\n## Call notes\nDemo contact 1 said 32 support agents answer around 30k tickets a month. Agents duplicate research across dashboards and documentation. Engineering is prototyping an internal assistant, but Demo contact 1 has not seen a rollout plan. She wants to understand the effort involved in buying rather than building. VP of CX makes the decision.\n## SDR notes — Demo SDR 1\nContact prefers an external tool but has not secured executive sponsorship. Internal project is reported, not independently assessed.\n## Agreed next step at the time\nDemonstrate agent review and content maintenance.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-08-27",
+      "title": "[DEMO] C07-CALL-02 | 2026-08-27 | Technical demonstration",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C07-CALL-02\n- Account: HarborMetric (C07)\n- Historical date: 2026-08-27, 11:00 (America/Los_Angeles)\n- Duration: 39 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C07 | HarborMetric — RelayPilot AI\n## Call notes\nDemo focused on changing a source article and reviewing its effect on a draft. Demo contact 1 liked the maintenance workflow. Asked if engineering could retain their own retrieval service while using the interface; that architecture has not been scoped or priced. She requested the normal $36k Growth proposal for comparison instead.\n## SDR notes — Demo SDR 1\nAvoid promising a custom hybrid integration. Need the actual decision owner to compare full ownership cost.\n## Agreed next step at the time\nSend standard proposal and ask for leadership review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-09-14",
+      "title": "[DEMO] C07-CALL-03 | 2026-09-14 | Leadership feedback",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C07-CALL-03\n- Account: HarborMetric (C07)\n- Historical date: 2026-09-14, 13:00 (America/Los_Angeles)\n- Duration: 18 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C07 | HarborMetric — RelayPilot AI\n## Call notes\nDemo contact 1 took the proposal to the VP of CX, who asked engineering to continue the internal project. She was not given an external evaluation budget. She does not know delivery date, maintenance allocation or acceptance criteria. Suggested a check-in after the next project review; did not offer an introduction to the VP.\n## SDR notes — Demo SDR 1\nThere is a real disagreement between user preference and buying strategy. We do not know that the internal project is failing.\n## Agreed next step at the time\nCheck after project review without expanding scope.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-09-30",
+      "title": "[DEMO] C07-CALL-04 | 2026-09-30 | External evaluation declined",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C07-CALL-04\n- Account: HarborMetric (C07)\n- Historical date: 2026-09-30, 10:00 (America/Los_Angeles)\n- Duration: 11 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C07 | HarborMetric — RelayPilot AI\n## Call notes\nLeadership remains committed to the internal solution. Demo contact 1 cannot get approval for a parallel pilot and asked us to close the current opportunity. She would welcome a future discussion if the strategy changes but cannot predict when. No external vendor selected or contract shared.\n## SDR notes — Demo SDR 1\nClose Lost on internal-build decision. A leadership appointment could justify research, but cannot establish that the strategy changed.\n## Agreed next step at the time\nNo recurring follow-up agreed.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-10-02",
+      "title": "[DEMO] C07 | 2026-10-02 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: HarborMetric\n- Domain: harbormetric.example.com\n- Business: Business intelligence SaaS\n- Location: San Francisco, US\n- Historical snapshot: 320 employees; 32 support agents; approximately 30000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, Head of Support\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-10-02\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: Leadership chose internal build\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-08-12\n- Last contact: 2026-09-30\n- Completed calls: 4\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nVP of Customer Experience chose an internal engineering project. Contact prefers buying but lacks approval for an external pilot.\n## Recorded conditions for any future review\nVerify an explicit change to build-versus-buy strategy; leadership news alone is not proof.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C07-CALL-01 — 2026-08-12: Build versus buy discovery (28 minutes)\n- C07-CALL-02 — 2026-08-27: Technical demonstration (39 minutes)\n- C07-CALL-03 — 2026-09-14: Leadership feedback (18 minutes)\n- C07-CALL-04 — 2026-09-30: External evaluation declined (11 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

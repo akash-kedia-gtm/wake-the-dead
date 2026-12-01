@@ -1,0 +1,86 @@
+{
+  "id": "crestlinedata-example-com",
+  "name": "Crestline Data",
+  "domain": "crestlinedata.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "COO"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "COO"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C06 | Crestline Data — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-07-27",
+    "blocker": "unknown",
+    "reason": "Mandatory EU-only hosting unsupported",
+    "details": "All support data and model processing must stay in the EU. RelayPilot cannot meet this requirement.",
+    "revisitCondition": "Only reconsider if the mandatory hosting requirement changes or the product gains an approved matching deployment.",
+    "firstContact": "2026-06-25",
+    "lastContact": "2026-07-23",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C06 | Crestline Data — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-07-27",
+      "blocker": "unknown",
+      "reason": "Mandatory EU-only hosting unsupported",
+      "details": "All support data and model processing must stay in the EU. RelayPilot cannot meet this requirement.",
+      "revisitCondition": "Only reconsider if the mandatory hosting requirement changes or the product gains an approved matching deployment.",
+      "firstContact": "2026-06-25",
+      "lastContact": "2026-07-23",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-06-25",
+      "title": "[DEMO] C06-CALL-01 | 2026-06-25 | Operations discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C06-CALL-01\n- Account: Crestline Data (C06)\n- Historical date: 2026-06-25, 11:00 (Europe/Berlin)\n- Duration: 23 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C06 | Crestline Data — RelayPilot AI\n## Call notes\nDemo contact 1 described eight agents handling about 4.8k tickets monthly. The team supports privacy-conscious customers, so source traceability matters. She asked where ticket data would be processed before discussing automation. We said deployment details must be reviewed with security and did not claim an EU-only configuration.\n## SDR notes — Demo SDR 1\nSecurity qualification should come before a long demo. Operational fit does not override a mandatory deployment requirement.\n## Agreed next step at the time\nSend deployment questionnaire and scope a review.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-09",
+      "title": "[DEMO] C06-CALL-02 | 2026-07-09 | Security requirements review",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C06-CALL-02\n- Account: Crestline Data (C06)\n- Historical date: 2026-07-09, 14:00 (Europe/Berlin)\n- Duration: 31 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C06 | Crestline Data — RelayPilot AI\n## Call notes\nDemo contact 1 returned the questionnaire with EU-only storage and model processing marked mandatory. We explained that the proposed RelayPilot deployment cannot guarantee that boundary. She asked whether redaction before processing could qualify; her reviewer does not consider that sufficient for this workflow. No pilot data was provided.\n## SDR notes — Demo SDR 1\nRedaction was explored but not accepted as an exception. Do not write that security is cleared because audit logs exist.\n## Agreed next step at the time\nDemo contact 1 to confirm whether any narrower use case is permitted.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-07-23",
+      "title": "[DEMO] C06-CALL-03 | 2026-07-23 | Requirement confirmed",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C06-CALL-03\n- Account: Crestline Data (C06)\n- Historical date: 2026-07-23, 10:30 (Europe/Berlin)\n- Duration: 12 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C06 | Crestline Data — RelayPilot AI\n## Call notes\nDemo contact 1 confirmed the EU processing requirement applies even to draft generation with human approval. No narrower exception is available. She appreciated the early answer and declined further evaluation. Said she could look again if an approved matching deployment is available, but gave no commitment or date.\n## SDR notes — Demo SDR 1\nClose Lost: product deployment mismatch. Budget, hiring and growth are not the missing facts here.\n## Agreed next step at the time\nNo meeting planned; do not restart on generic company growth.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-07-27",
+      "title": "[DEMO] C06 | 2026-07-27 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: Crestline Data\n- Domain: crestlinedata.example.com\n- Business: Privacy analytics SaaS\n- Location: Berlin, DE\n- Historical snapshot: 85 employees; 8 support agents; approximately 4800 monthly support interactions (contact-reported estimates)\n- Helpdesk: Zendesk\n- Contact: Demo contact 1, COO\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-07-27\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Mandatory EU-only hosting unsupported\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-06-25\n- Last contact: 2026-07-23\n- Completed calls: 3\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nAll support data and model processing must stay in the EU. RelayPilot cannot meet this requirement.\n## Recorded conditions for any future review\nOnly reconsider if the mandatory hosting requirement changes or the product gains an approved matching deployment.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C06-CALL-01 — 2026-06-25: Operations discovery (23 minutes)\n- C06-CALL-02 — 2026-07-09: Security requirements review (31 minutes)\n- C06-CALL-03 — 2026-07-23: Requirement confirmed (12 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

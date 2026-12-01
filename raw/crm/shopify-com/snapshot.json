@@ -1,0 +1,70 @@
+{
+  "id": "shopify-com",
+  "name": "Shopify",
+  "domain": "shopify.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "Director of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "Director of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C30 | Shopify — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-14",
+    "blocker": "expansion",
+    "reason": "International expansion postponed",
+    "details": "In this fictional scenario the expected regional launch was deferred, so the team postponed the related support project.",
+    "revisitCondition": "Revisit when the buyer confirms the specific regional rollout and when support preparation restarts.",
+    "firstContact": "2026-10-12",
+    "lastContact": "2026-10-12",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C30 | Shopify — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-14",
+      "blocker": "expansion",
+      "reason": "International expansion postponed",
+      "details": "In this fictional scenario the expected regional launch was deferred, so the team postponed the related support project.",
+      "revisitCondition": "Revisit when the buyer confirms the specific regional rollout and when support preparation restarts.",
+      "firstContact": "2026-10-12",
+      "lastContact": "2026-10-12",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-10-12",
+      "title": "[DEMO] C30 | 2026-10-12 | Discovery call",
+      "summary": "**SYNTHETIC CRM DEMO. THE COMPANY AND PUBLIC DOMAIN ARE REAL. THIS CONTACT AND CONVERSATION ARE FICTIONAL.**\n## Call notes\nThe demo buyer described preparing merchant support for a market rollout as the first workflow to evaluate. We walked through one queue, source-linked draft replies, and human review. In this fictional scenario the expected regional launch was deferred, so the team postponed the related support project.\n## SDR notes\nDemo SDR 1 proposed a narrow pilot and asked who would own it. Revisit when the buyer confirms the specific regional rollout and when support preparation restarts.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-14",
+      "title": "[DEMO] C30 | 2026-10-14 | Closed-lost summary",
+      "summary": "**SYNTHETIC CRM DEMO. THIS OPPORTUNITY AND SALES HISTORY ARE FICTIONAL.**\n## Why the deal closed lost\nInternational expansion postponed. In this fictional scenario the expected regional launch was deferred, so the team postponed the related support project.\n## Revisit condition\nRevisit when the buyer confirms the specific regional rollout and when support preparation restarts.\nThe proposed USD 36,000 annual pilot and Demo SDR 1 SDR label are test data.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

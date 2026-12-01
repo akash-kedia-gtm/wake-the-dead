@@ -1,0 +1,102 @@
+{
+  "id": "lumenboard-example-com",
+  "name": "LumenBoard",
+  "domain": "lumenboard.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "VP of Customer Experience"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "VP of Customer Experience"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C15 | LumenBoard — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-09-18",
+    "blocker": "unknown",
+    "reason": "Acquisition-related procurement hold",
+    "details": "Parent-company acquisition review froze new vendors. Parent procurement policy and integration decisions are not known.",
+    "revisitCondition": "Verify closure of the hold and the parent company's vendor approval process.",
+    "firstContact": "2026-07-15",
+    "lastContact": "2026-09-17",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C15 | LumenBoard — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-09-18",
+      "blocker": "unknown",
+      "reason": "Acquisition-related procurement hold",
+      "details": "Parent-company acquisition review froze new vendors. Parent procurement policy and integration decisions are not known.",
+      "revisitCondition": "Verify closure of the hold and the parent company's vendor approval process.",
+      "firstContact": "2026-07-15",
+      "lastContact": "2026-09-17",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-07-15",
+      "title": "[DEMO] C15-CALL-01 | 2026-07-15 | Customer experience discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C15-CALL-01\n- Account: LumenBoard (C15)\n- Historical date: 2026-07-15, 10:00 (Europe/Dublin)\n- Duration: 23 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C15 | LumenBoard — RelayPilot AI\n## Call notes\nDemo contact 1 has 12 support agents answering around 8.5k Intercom tickets/month. Similar questions about HR-system integrations take repeated research. She asked about an AI draft assistant with humans staying in control. Did not mention procurement restrictions during this call. Economic approval sits above her.\n## SDR notes — Demo SDR 1\nOperational fit worth exploring; business case and buyer approval not established.\n## Agreed next step at the time\nDemonstrate knowledge retrieval on a generic integration example.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-29",
+      "title": "[DEMO] C15-CALL-02 | 2026-07-29 | Integration support demo",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C15-CALL-02\n- Account: LumenBoard (C15)\n- Historical date: 2026-07-29, 11:00 (Europe/Dublin)\n- Duration: 40 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C15 | LumenBoard — RelayPilot AI\n## Call notes\nWalked through version-specific integration documentation. Demo contact 1 liked source links but asked about isolating draft suggestions from automatic replies. Explained review-first workflow. She requested a $24k outline and asked whether contract terms could transfer to a new parent company if needed; no transaction details shared.\n## SDR notes — Demo SDR 1\nPossible corporate event was hinted at, not a verified acquisition signal. Do not turn the question into an announcement or recorded fact about ownership.\n## Agreed next step at the time\nSend standard commercial outline and legal questions.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-08-13",
+      "title": "[DEMO] C15-CALL-03 | 2026-08-13 | Procurement hold disclosed",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C15-CALL-03\n- Account: LumenBoard (C15)\n- Historical date: 2026-08-13, 14:00 (Europe/Dublin)\n- Duration: 20 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C15 | LumenBoard — RelayPilot AI\n## Call notes\nDemo contact 1 said an acquisition review has placed new vendors on hold. She cannot submit a new supplier while procurement assesses the parent's systems. Did not share the parent's name or a closing date. Asked us to retain the proposal rather than start a pilot that might be stopped.\n## SDR notes — Demo SDR 1\nTreat this as a contact-reported restriction, not public transaction evidence. New vendor route unknown.\n## Agreed next step at the time\nDemo contact 1 to ask whether an evaluation exception is possible.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-09-03",
+      "title": "[DEMO] C15-CALL-04 | 2026-09-03 | Exception check",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C15-CALL-04\n- Account: LumenBoard (C15)\n- Historical date: 2026-09-03, 10:30 (Europe/Dublin)\n- Duration: 13 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C15 | LumenBoard — RelayPilot AI\n## Call notes\nNo exception approved. Parent procurement may favour existing enterprise suppliers, but Demo contact 1 has not seen a final list. Asked whether RelayPilot already has an agreement with the parent; without the parent identity we cannot establish that. Did not request or receive production data.\n## SDR notes — Demo SDR 1\nDo not infer eligibility or claim a master agreement. The unknown parent relationship matters.\n## Agreed next step at the time\nFinal check after internal procurement update.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-09-17",
+      "title": "[DEMO] C15-CALL-05 | 2026-09-17 | Close pending procurement decision",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C15-CALL-05\n- Account: LumenBoard (C15)\n- Historical date: 2026-09-17, 11:30 (Europe/Dublin)\n- Duration: 10 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C15 | LumenBoard — RelayPilot AI\n## Call notes\nDemo contact 1 still has no authority to onboard a new vendor and asked us to close the active evaluation. Open to reviewing later if procurement reopens. She did not promise the original scope or budget would survive integration. No contract or pilot started.\n## SDR notes — Demo SDR 1\nClose Lost: acquisition-related procurement hold. Public news may clarify the transaction, but buying authority and policy still need verification.\n## Agreed next step at the time\nNo meeting booked.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-6",
+      "date": "2026-09-18",
+      "title": "[DEMO] C15 | 2026-09-18 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: LumenBoard\n- Domain: lumenboard.example.com\n- Business: Employee experience SaaS\n- Location: Dublin, IE\n- Historical snapshot: 155 employees; 12 support agents; approximately 8500 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom\n- Contact: Demo contact 1, VP of Customer Experience\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-09-18\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Acquisition-related procurement hold\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-07-15\n- Last contact: 2026-09-17\n- Completed calls: 5\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nParent-company acquisition review froze new vendors. Parent procurement policy and integration decisions are not known.\n## Recorded conditions for any future review\nVerify closure of the hold and the parent company's vendor approval process.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C15-CALL-01 — 2026-07-15: Customer experience discovery (23 minutes)\n- C15-CALL-02 — 2026-07-29: Integration support demo (40 minutes)\n- C15-CALL-03 — 2026-08-13: Procurement hold disclosed (20 minutes)\n- C15-CALL-04 — 2026-09-03: Exception check (13 minutes)\n- C15-CALL-05 — 2026-09-17: Close pending procurement decision (10 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "parcelnest-example-com",
+  "name": "ParcelNest",
+  "domain": "parcelnest.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "COO"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "COO"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C02 | ParcelNest — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-08-26",
+    "blocker": "expansion",
+    "reason": "International expansion postponed",
+    "details": "European rollout was deferred; purchase depended on the new region rather than a failure in the existing process.",
+    "revisitCondition": "Revisit when European rollout becomes an approved project with a delivery owner.",
+    "firstContact": "2026-07-09",
+    "lastContact": "2026-08-24",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C02 | ParcelNest — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-08-26",
+      "blocker": "expansion",
+      "reason": "International expansion postponed",
+      "details": "European rollout was deferred; purchase depended on the new region rather than a failure in the existing process.",
+      "revisitCondition": "Revisit when European rollout becomes an approved project with a delivery owner.",
+      "firstContact": "2026-07-09",
+      "lastContact": "2026-08-24",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-07-09",
+      "title": "[DEMO] C02-CALL-01 | 2026-07-09 | Expansion discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C02-CALL-01\n- Account: ParcelNest (C02)\n- Historical date: 2026-07-09, 10:30 (Europe/London)\n- Duration: 24 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C02 | ParcelNest — RelayPilot AI\n## Call notes\nDemo contact 1 is planning support for a possible European rollout. Current Intercom setup is adequate for existing customers, around 20k tickets/month. New-region onboarding and after-hours coverage are the concern. She asked about keeping a common knowledge source across teams. Launch plan is still awaiting board approval; we have not seen a committed launch date.\n## SDR notes — Demo SDR 1\nBusiness case tied to expansion, not replacement of a failing incumbent. Need to qualify approval and expected new workload.\n## Agreed next step at the time\nPrepare a demo covering onboarding and queue routing.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-07-23",
+      "title": "[DEMO] C02-CALL-02 | 2026-07-23 | Onboarding workflow demo",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C02-CALL-02\n- Account: ParcelNest (C02)\n- Historical date: 2026-07-23, 11:00 (Europe/London)\n- Duration: 37 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C02 | ParcelNest — RelayPilot AI\n## Call notes\nWalked through account setup and shipment-status questions using a fictional queue. Demo contact 1 wanted escalation to stay with their regional specialists and would not accept autonomous account changes. Human approval model is acceptable in principle. Asked what happens when policies differ by region. Explained that approved source material and region-specific routing must be prepared first. No customer data connected.\n## SDR notes — Demo SDR 1\nNo production validation. Their region-specific documentation is unfinished, so implementation depends on more than software procurement.\n## Agreed next step at the time\nDemo contact 1 to confirm rollout scope before a commercial outline.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-08-10",
+      "title": "[DEMO] C02-CALL-03 | 2026-08-10 | Planning check-in",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C02-CALL-03\n- Account: ParcelNest (C02)\n- Historical date: 2026-08-10, 14:00 (Europe/London)\n- Duration: 17 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C02 | ParcelNest — RelayPilot AI\n## Call notes\nEuropean launch moved out of the immediate operating plan. Demo contact 1 said leadership is reallocating people to existing accounts and will revisit expansion at the next planning cycle. She asked to keep the $36k outline but not start security review. Could not say whether customer numbers or support staffing will change this quarter.\n## SDR notes — Demo SDR 1\nForecast should not assume expansion. The current proposal is contingent, with no procurement activity underway.\n## Agreed next step at the time\nCheck after the planning review; no technical work.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-4",
+      "date": "2026-08-24",
+      "title": "[DEMO] C02-CALL-04 | 2026-08-24 | Close expansion-dependent opportunity",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C02-CALL-04\n- Account: ParcelNest (C02)\n- Historical date: 2026-08-24, 09:30 (Europe/London)\n- Duration: 11 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C02 | ParcelNest — RelayPilot AI\n## Call notes\nBoard did not approve the European rollout for the current period. Demo contact 1 wants the existing support process retained and asked us to close the active evaluation. No objection to product quality was raised; it was not tested on production tickets. She would revisit when market entry has a committed owner and schedule. Did not agree to a recurring nurture meeting.\n## SDR notes — Demo SDR 1\nLost due to postponed expansion. An announcement that merely mentions Europe would need checking against an approved operating plan.\n## Agreed next step at the time\nClose Lost; retain scope document for an explicitly restarted programme.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-5",
+      "date": "2026-08-26",
+      "title": "[DEMO] C02 | 2026-08-26 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: ParcelNest\n- Domain: parcelnest.example.com\n- Business: Logistics management SaaS\n- Location: London, GB\n- Historical snapshot: 220 employees; 18 support agents; approximately 20000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom\n- Contact: Demo contact 1, COO\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-08-26\n- Status: Lost\n- Annual proposed contract: USD 36000\n- Primary loss reason: International expansion postponed\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-07-09\n- Last contact: 2026-08-24\n- Completed calls: 4\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nEuropean rollout was deferred; purchase depended on the new region rather than a failure in the existing process.\n## Recorded conditions for any future review\nRevisit when European rollout becomes an approved project with a delivery owner.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C02-CALL-01 — 2026-07-09: Expansion discovery (24 minutes)\n- C02-CALL-02 — 2026-07-23: Onboarding workflow demo (37 minutes)\n- C02-CALL-03 — 2026-08-10: Planning check-in (17 minutes)\n- C02-CALL-04 — 2026-08-24: Close expansion-dependent opportunity (11 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

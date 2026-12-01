@@ -1,0 +1,78 @@
+{
+  "id": "northpeak-example-com",
+  "name": "NorthPeak Ops",
+  "domain": "northpeak.example.com",
+  "dataClass": "synthetic_demo_crm",
+  "contact": {
+    "id": "contact-1",
+    "name": "Demo contact 1",
+    "title": "COO"
+  },
+  "contacts": [
+    {
+      "id": "contact-1",
+      "name": "Demo contact 1",
+      "title": "COO"
+    }
+  ],
+  "deal": {
+    "id": "deal-1",
+    "name": "[DEMO] C08 | NorthPeak Ops — RelayPilot AI",
+    "status": "Lost",
+    "date": "2026-10-23",
+    "blocker": "unknown",
+    "reason": "Voice workload unsupported",
+    "details": "Most of 6000 monthly interactions are phone calls. Product supports text; buyer will not add a tool for a small slice of the workload.",
+    "revisitCondition": "Revisit if support materially moves to text or a suitable voice capability becomes available.",
+    "firstContact": "2026-10-06",
+    "lastContact": "2026-10-22",
+    "doNotContact": false,
+    "contactIds": [
+      "contact-1"
+    ]
+  },
+  "deals": [
+    {
+      "id": "deal-1",
+      "name": "[DEMO] C08 | NorthPeak Ops — RelayPilot AI",
+      "status": "Lost",
+      "date": "2026-10-23",
+      "blocker": "unknown",
+      "reason": "Voice workload unsupported",
+      "details": "Most of 6000 monthly interactions are phone calls. Product supports text; buyer will not add a tool for a small slice of the workload.",
+      "revisitCondition": "Revisit if support materially moves to text or a suitable voice capability becomes available.",
+      "firstContact": "2026-10-06",
+      "lastContact": "2026-10-22",
+      "doNotContact": false,
+      "contactIds": [
+        "contact-1"
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "note-1",
+      "date": "2026-10-06",
+      "title": "[DEMO] C08-CALL-01 | 2026-10-06 | Channel-fit discovery",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C08-CALL-01\n- Account: NorthPeak Ops (C08)\n- Historical date: 2026-10-06, 10:30 (Europe/London)\n- Duration: 25 minutes\n- Channel: Google Meet\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C08 | NorthPeak Ops — RelayPilot AI\n## Call notes\nDemo contact 1 estimates about 6k support interactions a month. Most are phone calls from field supervisors; Intercom covers a smaller text queue. He asked whether RelayPilot could listen to calls and draft responses for live agents. Clarified that proposed product covers text, not voice. Agreed to look at the size of the text-only problem before ending the discussion.\n## SDR notes — Demo SDR 1\nInitial volume figure is interactions across channels, not 6k text tickets. Do not use it directly for a text-automation ROI case.\n## Agreed next step at the time\nDemo contact 1 to check channel split.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-2",
+      "date": "2026-10-22",
+      "title": "[DEMO] C08-CALL-02 | 2026-10-22 | Workload split and decision",
+      "summary": "SYNTHETIC DEMO DATA — invented sales history, not a recording or transcript.\n## Call record\n- Source ID: C08-CALL-02\n- Account: NorthPeak Ops (C08)\n- Historical date: 2026-10-22, 11:30 (Europe/London)\n- Duration: 15 minutes\n- Channel: Phone\n- Participants: Demo contact 1; Demo SDR 1 (fictional SDR)\n- Outcome: Completed\n- Related opportunity: \\[DEMO\\] C08 | NorthPeak Ops — RelayPilot AI\n## Call notes\nDemo contact 1 checked a recent report: calls remain the dominant workload. Exact text count was not shared, but he said it does not justify another annual tool. No plan to shift customers away from phone support. He would reconsider if channel strategy changes or suitable voice functionality becomes available.\n## SDR notes — Demo SDR 1\nClose Lost for voice-first mismatch. Hiring more agents could increase the wrong type of demand for our product.\n## Agreed next step at the time\nNo pilot or follow-up meeting.\nThe note creation timestamp is the seed import date. The historical call date above is fictional. No external hiring, funding or news event is asserted by this note.",
+      "parent": "contact",
+      "parentId": "contact-1"
+    },
+    {
+      "id": "note-3",
+      "date": "2026-10-23",
+      "title": "[DEMO] C08 | 2026-10-23 | Closed-lost disposition and source index",
+      "summary": "SYNTHETIC DEMO DATA — fictional closed-lost sales history.\n## Account and contact\n- Company: NorthPeak Ops\n- Domain: northpeak.example.com\n- Business: Field operations SaaS\n- Location: Manchester, GB\n- Historical snapshot: 120 employees; 11 support agents; approximately 6000 monthly support interactions (contact-reported estimates)\n- Helpdesk: Intercom; predominantly phone support\n- Contact: Demo contact 1, COO\n- Email: [email removed] (reserved demo address)\n## Final SDR disposition — 2026-10-23\n- Status: Lost\n- Annual proposed contract: USD 24000\n- Primary loss reason: Voice workload unsupported\n- SDR: Demo SDR 1 (fictional label)\n- First contact: 2026-10-06\n- Last contact: 2026-10-22\n- Completed calls: 2\n- Do not contact request: No explicit blanket request recorded; respect any cadence limits in the call notes\nMost of 6000 monthly interactions are phone calls. Product supports text; buyer will not add a tool for a small slice of the workload.\n## Recorded conditions for any future review\nRevisit if support materially moves to text or a suitable voice capability becomes available.\nThese are historical buyer statements and SDR interpretations, not evidence that the conditions have been met.\n## Call source index\nThe separate dated call notes are attached to the associated contact's Notes tab.\n- C08-CALL-01 — 2026-10-06: Channel-fit discovery (25 minutes)\n- C08-CALL-02 — 2026-10-22: Workload split and decision (15 minutes)\n## Source boundaries\nCustomer statements, estimates and SDR hypotheses remain distinguishable in the original notes. External hiring, funding and news evidence must be collected separately and added only to the per-company wiki. A wiki recommendation must not overwrite Lost status, this history or the raw CRM export.\nBatch: relaypilot*closed*lost*20261130*v1. Attio record creation dates reflect this import, not the fictional interaction dates.",
+      "parent": "deal",
+      "parentId": "deal-1"
+    }
+  ]
+}

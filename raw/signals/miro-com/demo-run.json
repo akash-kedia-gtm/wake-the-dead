@@ -1,0 +1,39 @@
+{
+  "mode": "live",
+  "checkedAt": "2026-12-01T10:23:00.368Z",
+  "company": {
+    "id": "miro-com",
+    "name": "Miro",
+    "domain": "miro.com"
+  },
+  "checks": [
+    {
+      "kind": "funding",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1,
+      "event": {
+        "id": "miro-com-funding",
+        "date": "2026-11-05",
+        "dateBasis": "source",
+        "summary": "Miro: Acquisition History and Rebuild Plan - Startups.RIP",
+        "url": "https://startups.rip/company/miro"
+      }
+    },
+    {
+      "kind": "news",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    },
+    {
+      "kind": "hiring",
+      "status": "checked",
+      "provider": "tavily",
+      "endpoint": "https://api.tavily.com/search",
+      "attempts": 1
+    }
+  ]
+}
